@@ -1,0 +1,31 @@
+{
+ "pcg64": {
+  "counts": [
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "detail": {
+   "diehard_rank_32x32": 1,
+   "sts_serial": 2,
+   "diehard_count_1s_byt": 1
+  }
+ }
+}

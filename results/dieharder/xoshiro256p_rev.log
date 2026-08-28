@@ -1,0 +1,111 @@
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  6.66e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+   diehard_birthdays|   0|       100|     100|0.19956983|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  6.93e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+  diehard_rank_32x32|   0|     40000|     100|0.00255659|   WEAK   
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  7.17e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+diehard_count_1s_str|   0|    256000|     100|0.07195748|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  7.25e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+diehard_count_1s_byt|   0|    256000|     100|0.10573103|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  7.01e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+        diehard_runs|   0|    100000|     100|0.98405091|  PASSED  
+        diehard_runs|   0|    100000|     100|0.80516829|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  6.95e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+         sts_monobit|   1|    100000|     100|0.46393683|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  7.03e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+            sts_runs|   2|    100000|     100|0.50667576|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  7.12e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+          sts_serial|   1|    100000|     100|0.46393683|  PASSED  
+          sts_serial|   2|    100000|     100|0.91275884|  PASSED  
+          sts_serial|   3|    100000|     100|0.60362034|  PASSED  
+          sts_serial|   3|    100000|     100|0.13919142|  PASSED  
+          sts_serial|   4|    100000|     100|0.95591980|  PASSED  
+          sts_serial|   4|    100000|     100|0.89574836|  PASSED  
+          sts_serial|   5|    100000|     100|0.39429304|  PASSED  
+          sts_serial|   5|    100000|     100|0.22684935|  PASSED  
+          sts_serial|   6|    100000|     100|0.99828219|   WEAK   
+          sts_serial|   6|    100000|     100|0.59041008|  PASSED  
+          sts_serial|   7|    100000|     100|0.68209236|  PASSED  
+          sts_serial|   7|    100000|     100|0.90678407|  PASSED  
+          sts_serial|   8|    100000|     100|0.17862852|  PASSED  
+          sts_serial|   8|    100000|     100|0.86260557|  PASSED  
+          sts_serial|   9|    100000|     100|0.66506435|  PASSED  
+          sts_serial|   9|    100000|     100|0.73297068|  PASSED  
+          sts_serial|  10|    100000|     100|0.67683783|  PASSED  
+          sts_serial|  10|    100000|     100|0.95308749|  PASSED  
+          sts_serial|  11|    100000|     100|0.78844083|  PASSED  
+          sts_serial|  11|    100000|     100|0.31357752|  PASSED  
+          sts_serial|  12|    100000|     100|0.35670180|  PASSED  
+          sts_serial|  12|    100000|     100|0.59489304|  PASSED  
+          sts_serial|  13|    100000|     100|0.35746133|  PASSED  
+          sts_serial|  13|    100000|     100|0.42532696|  PASSED  
+          sts_serial|  14|    100000|     100|0.80142522|  PASSED  
+          sts_serial|  14|    100000|     100|0.98504044|  PASSED  
+          sts_serial|  15|    100000|     100|0.79832849|  PASSED  
+          sts_serial|  15|    100000|     100|0.75556596|  PASSED  
+          sts_serial|  16|    100000|     100|0.99440428|  PASSED  
+          sts_serial|  16|    100000|     100|0.11073275|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|results/streams/xoshiro256p_rev_50M.bin|  6.98e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+      rgb_lagged_sum|   0|   1000000|     100|0.10983217|  PASSED  

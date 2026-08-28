@@ -1,0 +1,117 @@
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  6.72e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+   diehard_birthdays|   0|       100|     100|0.34136231|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  6.98e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+# The file file_input_raw was rewound 2 times
+  diehard_rank_32x32|   0|     40000|     100|0.45386727|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  7.13e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+diehard_count_1s_str|   0|    256000|     100|0.85393189|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  7.02e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+# The file file_input_raw was rewound 2 times
+diehard_count_1s_byt|   0|    256000|     100|0.39254512|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  6.90e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+        diehard_runs|   0|    100000|     100|0.32831796|  PASSED  
+        diehard_runs|   0|    100000|     100|0.44014786|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  7.00e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+         sts_monobit|   1|    100000|     100|0.86572068|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  7.04e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+            sts_runs|   2|    100000|     100|0.17567649|  PASSED  
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  7.15e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+          sts_serial|   1|    100000|     100|0.86572068|  PASSED  
+          sts_serial|   2|    100000|     100|0.82197655|  PASSED  
+          sts_serial|   3|    100000|     100|0.71744838|  PASSED  
+          sts_serial|   3|    100000|     100|0.15847545|  PASSED  
+          sts_serial|   4|    100000|     100|0.57928897|  PASSED  
+          sts_serial|   4|    100000|     100|0.42175376|  PASSED  
+          sts_serial|   5|    100000|     100|0.05514982|  PASSED  
+          sts_serial|   5|    100000|     100|0.02022257|  PASSED  
+          sts_serial|   6|    100000|     100|0.29863266|  PASSED  
+          sts_serial|   6|    100000|     100|0.48878635|  PASSED  
+          sts_serial|   7|    100000|     100|0.17771622|  PASSED  
+          sts_serial|   7|    100000|     100|0.51155506|  PASSED  
+          sts_serial|   8|    100000|     100|0.98545403|  PASSED  
+          sts_serial|   8|    100000|     100|0.81285273|  PASSED  
+          sts_serial|   9|    100000|     100|0.58759362|  PASSED  
+          sts_serial|   9|    100000|     100|0.10370158|  PASSED  
+          sts_serial|  10|    100000|     100|0.06135409|  PASSED  
+          sts_serial|  10|    100000|     100|0.06700866|  PASSED  
+          sts_serial|  11|    100000|     100|0.38948755|  PASSED  
+          sts_serial|  11|    100000|     100|0.14514732|  PASSED  
+          sts_serial|  12|    100000|     100|0.77586007|  PASSED  
+          sts_serial|  12|    100000|     100|0.31419505|  PASSED  
+          sts_serial|  13|    100000|     100|0.64279994|  PASSED  
+          sts_serial|  13|    100000|     100|0.93302554|  PASSED  
+          sts_serial|  14|    100000|     100|0.94278412|  PASSED  
+          sts_serial|  14|    100000|     100|0.40200935|  PASSED  
+          sts_serial|  15|    100000|     100|0.40036685|  PASSED  
+          sts_serial|  15|    100000|     100|0.21742384|  PASSED  
+          sts_serial|  16|    100000|     100|0.61854213|  PASSED  
+          sts_serial|  16|    100000|     100|0.26490117|  PASSED  
+Error:  Can only test distribution of positive ntuples.
+        Use -n ntuple for 0 < ntuple.
+        Read test description with dieharder -d 200 -h.
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+ file_input_raw|/home/claude/repro/results/streams/pcg64dxsm_200M.bin|  6.94e+07  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+# The file file_input_raw was rewound 2 times
+      rgb_lagged_sum|   0|   1000000|     100|0.53585791|  PASSED  
